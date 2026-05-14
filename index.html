@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BITI'S HUNTER — Inner Trace, Outer Pace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Anton&family=Bungee&family=Bungee+Shade&family=Permanent+Marker&family=Special+Elite&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- SVG FILTERS — paper roughness for torn edges -->
+<!-- ============================================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="paper-tear" x="-2%" y="-50%" width="104%" height="200%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.04" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="14"/>
+    </filter>
+    <filter id="paper-tear-fine" x="-2%" y="-30%" width="104%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.08" numOctaves="2" seed="3" result="noise2"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise2" scale="8"/>
+    </filter>
+    <filter id="paper-tear-card" x="-3%" y="-3%" width="106%" height="106%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05 0.06" numOctaves="2" seed="9" result="noise3"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise3" scale="6"/>
+    </filter>
+  </defs>
+</svg>
+
+
+<!-- ============================================ -->
+<!-- LOADING SCREEN -->
+<!-- ============================================ -->
+<div class="loader" id="loader">
+  <div class="loader-noise"></div>
+  <div class="loader-splat loader-splat-1"></div>
+  <div class="loader-splat loader-splat-2"></div>
+  <div class="loader-dots loader-dots-tl"></div>
+  <div class="loader-dots loader-dots-br"></div>
+
+  <div class="loader-content">
+    <div class="loader-eyebrow">BITI'S HUNTER ⚡ SUMMER 2026</div>
+    <h1 class="loader-slogan">
+      <span class="ls-line">KHÔNG</span>
+      <span class="ls-line ls-line-2">BƯỚC TỚI</span>
+      <span class="ls-line">KHÔNG</span>
+      <span class="ls-line ls-line-2">GÌ MỚI</span>
+    </h1>
+    <div class="loader-en">no steps forward · nothing new</div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill" id="loaderBarFill"></div>
+    </div>
+    <div class="loader-pct" id="loaderPct">00%</div>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- NAV -->
+<!-- ============================================ -->
+<nav id="nav">
+  <a href="#" class="logo" onclick="goHome();return false;" aria-label="Biti's Hunter home">
+    <span class="logo-mark">
+      <svg viewBox="0 0 360 200" fill="currentColor" aria-hidden="true">
+        <!-- Biti's Hunter mark: two thick angular bolts overlapping to form a slanted "H"
+             with a long lightning streak shooting right -->
+        <!-- LEFT bolt: thick parallelogram pillar with sharp notches -->
+        <path d="
+          M 25 35
+          L 100 25
+          L 130 95
+          L 175 88
+          L 175 118
+          L 140 124
+          L 165 180
+          L 90 188
+          L 60 118
+          L 18 124
+          L 18 94
+          L 50 88
+          Z
+        "/>
+        <!-- RIGHT bolt: pillar with long pointed streak extending rightward -->
+        <path d="
+          M 175 32
+          L 250 22
+          L 280 92
+          L 350 82
+          L 285 122
+          L 305 178
+          L 230 188
+          L 200 118
+          L 175 122
+          L 175 88
+          L 205 84
+          Z
+        "/>
+      </svg>
+    </span>
+    <span class="logo-txt">
+      <span class="logo-txt-top">BITI'S HUNTER</span>
+      <span class="logo-txt-sub">inner trace × outer pace</span>
+    </span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" onclick="goHome();closeMenu();return false;">Home</a></li>
+    <li><a href="#how" onclick="navTo('how');closeMenu();return false;">How it works</a></li>
+    <li><a href="#" onclick="goBoard();closeMenu();return false;">Story board</a></li>
+    <li><a href="#" onclick="goAbout();closeMenu();return false;">About campaign</a></li>
+    <li><a href="https://bitis.com.vn/?utm_campaign=1996286&utm_content=FnqizJQ1IYDhH7s8ipyKSawflsgI1u8SxyJtSZ1776338927&ref=accesstrade&utm_source=accesstrade&aff_sid=FnqizJQ1IYDhH7s8ipyKSawflsgI1u8SxyJtSZ1776338927&gad_source=1&gad_campaignid=23811994232&gbraid=0AAAABDicp9hgwUH9XA9w0RSk1lHXe1j9O&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSd3751DoWcdbouKlYsPfS4d1AXdf9249i1af2icqH_SYJKec3xLVwoaAiSTEALw_wcB" target="_blank" rel="noopener" onclick="closeMenu()">Collection ↗</a></li>
+    <li class="mobile-auth-slot" id="mobileAuthSlot"></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-auth" id="navAuth">
+    <button class="auth-btn" onclick="openAuth()">Sign in</button>
+  </div>
+</nav>
+
+<!-- ============================================ -->
+<!-- HOME / LANDING -->
+<!-- ============================================ -->
+<div id="home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-video-wrap">
+      <iframe
+        src="https://www.youtube.com/embed/Rm36bGA5U70?autoplay=1&mute=1&loop=1&playlist=Rm36bGA5U70&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3"
+        frameborder="0" allow="autoplay; encrypted-media" allowfullscreen
+        title="Biti's Hunter campaign video"></iframe>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Summer Campaign · 2026</span>
+      <h1 class="hero-title">
+        <span class="ht-row">INNER <em>TRACE</em></span>
+        <span class="ht-row ht-row-2">OUTER <em>PACE</em></span>
+      </h1>
+      <p class="hero-vn">Tỏa Sắc Riêng — Kiên Bước Tiến</p>
+      <p class="hero-sub">
+        The brand steps back. The tongue is yours.<br/>
+        Every Biti's Hunter, a different story walking forward.
+      </p>
+      <div class="cta-row">
+        <button class="cta-primary" onclick="goBoard()">
+          <span>Share your story</span>
+          <span class="arrow">→</span>
+        </button>
+        <button class="cta-secondary" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">
+          See how
+        </button>
+      </div>
+    </div>
+
+    <!-- torn paper transition handled by .how::before -->
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>không bước tới</span><span>★</span>
+      <span>không gì mới</span><span>★</span>
+      <span>inner trace · outer pace</span><span>★</span>
+      <span>tỏa sắc riêng</span><span>★</span>
+      <span>kiên bước tiến</span><span>★</span>
+      <span>không bước tới</span><span>★</span>
+      <span>không gì mới</span><span>★</span>
+      <span>inner trace · outer pace</span><span>★</span>
+      <span>tỏa sắc riêng</span><span>★</span>
+      <span>kiên bước tiến</span><span>★</span>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="how-inner">
+      <span class="section-tag">How it works · 03 steps</span>
+      <h2 class="section-h">
+        STRIP <em>the logo,</em><br/>
+        PRINT <em>your story.</em>
+      </h2>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Grab a pair</h3>
+          <p class="step-desc">Pick up any Biti's Hunter at our store. The tongue is blank — no logo, no template. Fresh canvas, your move.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">02</div>
+          <h3 class="step-title">Make it yours</h3>
+          <p class="step-desc">Paint, embroider, stitch, scribble. Print the day you almost gave up. The face of someone you love. Whatever it is — make it real.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Post the proof</h3>
+          <p class="step-desc">Drop a photo of your tongue + the story behind it on the board. Watch yours land next to thousands of others. The wall keeps growing.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / MANIFESTO -->
+  <section class="manifesto" id="about">
+    <div class="manifesto-halftone"></div>
+    <div class="manifesto-inner">
+      <span class="section-tag light">Manifesto</span>
+      <h2 class="section-h light">
+        WE'RE <em>NOT</em><br/>
+        THE LOUD PART<br/>
+        ANYMORE.
+      </h2>
+      <div class="manifesto-body">
+        <p>For 40+ years our logo sat on every tongue. Same shoe. Same mark. Same mouth.</p>
+        <p>Not anymore. We're stepping back. The tongue belongs to whoever's wearing the shoe — your wins, your losses, your favorite line, the friend you lost, the version of yourself you're walking toward.</p>
+        <p class="kicker">The brand is silent now. <em>You talk.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-tag">
+          INNER <em>trace,</em><br/>
+          OUTER <em>pace.</em>
+        </div>
+        <p>A Biti's Hunter campaign — limited drop, unlimited stories.</p>
+        <p class="footer-vn">Tỏa Sắc Riêng — Kiên Bước Tiến</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="#" onclick="goHome();return false;">Home</a>
+        <a href="#how" onclick="navTo('how');return false;">How it works</a>
+        <a href="#" onclick="goBoard();return false;">Story board</a>
+        <a href="#" onclick="goAbout();return false;">About campaign</a>
+        <a href="https://bitis.com.vn/?utm_campaign=1996286&utm_content=FnqizJQ1IYDhH7s8ipyKSawflsgI1u8SxyJtSZ1776338927&ref=accesstrade&utm_source=accesstrade&aff_sid=FnqizJQ1IYDhH7s8ipyKSawflsgI1u8SxyJtSZ1776338927&gad_source=1&gad_campaignid=23811994232&gbraid=0AAAABDicp9hgwUH9XA9w0RSk1lHXe1j9O&gclid=Cj0KCQjw2YDQBhD_ARIsAE1qeSd3751DoWcdbouKlYsPfS4d1AXdf9249i1af2icqH_SYJKec3xLVwoaAiSTEALw_wcB" target="_blank" rel="noopener">Shop collection ↗</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="https://www.instagram.com/bitis.hunter/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.tiktok.com/@bitis.hunter" target="_blank" rel="noopener">TikTok ↗</a>
+        <a href="https://www.youtube.com/@bitis5826" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="#">contact@bitishunter.vn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Biti's Hunter — Made in Vietnam</span>
+      <span>không bước tới · không gì mới</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================================ -->
+<!-- BOARD PAGE -->
+<!-- ============================================ -->
+<div class="board-page" id="boardPage">
+  <div class="board-splatter"></div>
+  <div class="board-halftone"></div>
+  <div class="board-dots board-dots-1"></div>
+  <div class="board-dots board-dots-2"></div>
+  <div class="board-dots board-dots-3"></div>
+  <div class="board-dots board-dots-4"></div>
+  <div class="board-dots board-dots-5"></div>
+
+  <div class="board-header">
+    <div class="crumb" onclick="goHome()">← back to home</div>
+    <h1 class="board-title">
+      THE <em>STORY</em><br/>BOARD
+    </h1>
+    <p class="board-vn">Mọi đôi giày, một câu chuyện</p>
+    <div class="board-stats">
+      <div class="stat"><strong id="statPosts">0</strong>stories shared</div>
+      <div class="stat"><strong id="statLikes">0</strong>hearts given</div>
+      <div class="stat"><strong id="statAuthors">0</strong>storytellers</div>
+    </div>
+  </div>
+
+  <div class="board-actions">
+    <button class="post-btn" onclick="openComposer()">+ Post your story</button>
+    <button class="filter-pill active" data-filter="all" onclick="setFilter('all')">All</button>
+    <button class="filter-pill" data-filter="recent" onclick="setFilter('recent')">Recent</button>
+    <button class="filter-pill" data-filter="liked" onclick="setFilter('liked')">Most loved</button>
+    <button class="filter-pill" data-filter="mine" onclick="setFilter('mine')">Mine</button>
+  </div>
+
+  <div class="wall" id="wall"></div>
+</div>
+
+<!-- ============================================ -->
+<!-- ABOUT CAMPAIGN PAGE (blank placeholder) -->
+<!-- ============================================ -->
+<div class="about-page" id="aboutPage">
+  <div class="about-splatter"></div>
+  <div class="about-dots about-dots-1"></div>
+  <div class="about-dots about-dots-2"></div>
+
+  <div class="about-inner">
+    <div class="crumb" onclick="goHome()">← back to home</div>
+    <span class="section-tag">About</span>
+    <h1 class="about-title">
+      ABOUT THE<br/><em>CAMPAIGN</em>
+    </h1>
+    <p class="about-vn">Tỏa Sắc Riêng — Kiên Bước Tiến</p>
+
+    <div class="mockup-intro">
+      <p>Below — a walkthrough of the campaign concept, visual system, and key deliverables. Click any mockup to read more.</p>
+    </div>
+
+    <div class="mockup-grid" id="mockupGrid"></div>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- MOCKUP DETAIL MODAL -->
+<!-- ============================================ -->
+<div class="modal-backdrop mockup-detail-backdrop" id="mockupDetailModal" hidden onclick="closeMockupDetail(event)">
+  <div class="mockup-detail" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeMockupDetail()" aria-label="Close">×</button>
+    <div class="mockup-detail-img-wrap">
+      <img id="mdImg" class="mockup-detail-img" alt="" onerror="this.onerror=null;this.classList.add('img-missing');this.removeAttribute('src');" />
+    </div>
+    <div class="mockup-detail-body">
+      <span class="section-tag light" id="mdTag">Mockup</span>
+      <h2 id="mdTitle" class="mockup-detail-title"></h2>
+      <div id="mdContent" class="mockup-detail-content"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- AUTH MODAL -->
+<!-- ============================================ -->
+<div class="modal-backdrop" id="authModal" hidden>
+  <div class="modal">
+    <button class="modal-close" onclick="closeAuth()" aria-label="Close">×</button>
+    <h2 class="modal-h">STEP <em>IN.</em></h2>
+    <p class="lead">Pick a name. Pick a color. That's all we need.</p>
+
+    <div class="auth-tabs">
+      <button class="active" data-tab="username" onclick="switchTab('username')">Username</button>
+      <button data-tab="email" onclick="switchTab('email')">Email</button>
+    </div>
+
+    <div id="tab-username">
+      <label>your username</label>
+      <input type="text" id="authUsername" placeholder="e.g. nana_walks" maxlength="24" />
+    </div>
+    <div id="tab-email" style="display:none">
+      <label>email</label>
+      <input type="email" id="authEmail" placeholder="you@email.com" />
+      <label>display name</label>
+      <input type="text" id="authDisplayName" placeholder="how should we call you?" maxlength="24" />
+    </div>
+
+    <label>pick your color</label>
+    <div class="avatar-pick" id="avatarPick"></div>
+
+    <button class="modal-submit" onclick="submitAuth()">Sign me in →</button>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- COMPOSER MODAL -->
+<!-- ============================================ -->
+<div class="modal-backdrop" id="composerModal" hidden>
+  <div class="composer">
+    <button class="modal-close" onclick="closeComposer()" aria-label="Close">×</button>
+    <h2 class="modal-h">TELL <em>YOUR STORY.</em></h2>
+    <p class="lead">A photo of your tongue + a few lines about why. That's it.</p>
+
+    <label>photo of your shoe tongue *</label>
+    <div class="img-drop" id="imgDrop" onclick="document.getElementById('imgInput').click()">
+      <p>tap to upload an image</p>
+      <p class="small">jpg / png · max 2mb</p>
+    </div>
+    <input type="file" id="imgInput" accept="image/*" hidden onchange="handleImgUpload(event)" />
+
+    <label>headline</label>
+    <input type="text" id="postTitle" placeholder="give your story a name" maxlength="60" />
+
+    <label>your story</label>
+    <textarea id="postStory" placeholder="why this design? what's behind it?" maxlength="400"></textarea>
+
+    <div class="composer-actions">
+      <button class="btn-ghost" onclick="closeComposer()">Cancel</button>
+      <button class="btn-submit" id="submitPost" onclick="submitPost()">Post →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- POST DETAIL MODAL — click any card to expand -->
+<!-- ============================================ -->
+<div class="modal-backdrop post-detail-backdrop" id="postDetailModal" hidden onclick="closePostDetail(event)">
+  <div class="post-detail" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closePostDetail()" aria-label="Close">×</button>
+    <div class="post-detail-grid">
+      <div class="post-detail-img-wrap">
+        <img id="pdImg" class="post-detail-img" alt="" onerror="this.onerror=null;this.classList.add('img-missing');this.removeAttribute('src');" />
+      </div>
+      <div class="post-detail-body">
+        <h2 id="pdTitle" class="post-detail-title"></h2>
+        <div class="post-detail-author">
+          <span id="pdAvatar" class="post-detail-avatar"></span>
+          <div class="post-detail-author-meta">
+            <span id="pdAuthor" class="post-detail-author-name"></span>
+            <span id="pdDate" class="post-detail-date"></span>
+          </div>
+        </div>
+        <div class="post-detail-story-wrap">
+          <p id="pdStory" class="post-detail-story"></p>
+        </div>
+        <div class="post-detail-actions">
+          <button id="pdLike" class="post-detail-like" onclick="toggleLikeFromModal()">
+            <span class="heart">♡</span><span id="pdLikeCount">0</span>
+          </button>
+          <button id="pdDelete" class="post-detail-delete" onclick="deleteFromModal()" hidden>Delete post</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- SCRIPTS -->
+<!-- ============================================ -->
+<script src="js/loader.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/board.js"></script>
+<script src="js/about.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

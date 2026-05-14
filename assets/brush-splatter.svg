@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="currentColor">
+  <path d="M40 180 Q120 80 240 140 Q380 220 480 120 Q580 40 720 180 Q760 220 700 280 Q580 360 460 280 Q320 200 200 280 Q80 360 40 280 Z" opacity="0.95"/>
+  <circle cx="100" cy="60" r="14" opacity="0.85"/>
+  <circle cx="160" cy="40" r="6" opacity="0.7"/>
+  <circle cx="220" cy="60" r="9" opacity="0.8"/>
+  <circle cx="540" cy="40" r="11" opacity="0.85"/>
+  <circle cx="600" cy="20" r="5" opacity="0.7"/>
+  <circle cx="680" cy="50" r="8" opacity="0.8"/>
+  <circle cx="80" cy="340" r="12" opacity="0.85"/>
+  <circle cx="160" cy="360" r="6" opacity="0.7"/>
+  <circle cx="240" cy="340" r="9" opacity="0.8"/>
+  <circle cx="500" cy="360" r="10" opacity="0.85"/>
+  <circle cx="580" cy="380" r="5" opacity="0.7"/>
+  <circle cx="660" cy="340" r="8" opacity="0.8"/>
+  <ellipse cx="380" cy="200" rx="180" ry="60" opacity="0.4" transform="rotate(-8 380 200)"/>
+  <path d="M740 200 L780 210 L770 230 L750 220 Z" opacity="0.9"/>
+  <path d="M20 200 L60 195 L55 220 L25 215 Z" opacity="0.9"/>
+</svg>
