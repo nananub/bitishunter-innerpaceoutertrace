@@ -106,13 +106,13 @@ body{
   text-transform:uppercase;
 }
 .loader-slogan{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Ga Maamli','Archivo Black','Oswald',sans-serif;
   font-size:clamp(48px,9vw,128px);
   line-height:0.92;letter-spacing:-0.03em;
   color:var(--ink);
   text-transform:uppercase;
-  font-style:italic;
-  font-weight:900;
+  font-style:normal;
+  font-weight:400;
 }
 .ls-line{
   display:block;
@@ -184,7 +184,7 @@ nav{
 .logo-mark svg{width:100%;height:100%}
 .logo-txt{display:flex;flex-direction:column;line-height:1.05}
 .logo-txt-top{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:18px;
   letter-spacing:-0.01em;
   text-transform:uppercase;
@@ -218,7 +218,7 @@ nav{
 .auth-btn{
   background:var(--orange-400);color:var(--ink);
   border:none;padding:10px 20px;
-  font-family:'Archivo Black',sans-serif;font-size:12px;letter-spacing:0.06em;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:12px;letter-spacing:0.06em;
   text-transform:uppercase;cursor:pointer;
   font-style:italic;
   clip-path:polygon(8% 0,100% 0,92% 100%,0 100%);
@@ -237,7 +237,7 @@ nav{
   width:28px;height:28px;border-radius:50%;
   display:flex;align-items:center;justify-content:center;
   font-weight:900;font-size:13px;color:var(--ink);
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
 }
 .signout-btn{
   background:transparent;color:var(--orange-400);
@@ -346,7 +346,7 @@ body.page-about .hero-video-wrap{
   position:absolute;
   z-index:3;
   display:flex;gap:18px;
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:32px;color:var(--accent-lime);
   pointer-events:none;
 }
@@ -392,7 +392,7 @@ body.page-about .hero-video-wrap{
 }
 
 .hero-title{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(56px,12vw,180px);
   line-height:0.85;letter-spacing:-0.04em;
   text-transform:uppercase;
@@ -422,9 +422,9 @@ body.page-about .hero-video-wrap{
     var(--paper-cream);
   background-blend-mode:multiply;
   color:var(--ink);
-  font-family:'Permanent Marker',cursive;
-  font-size:clamp(18px,2.2vw,28px);
-  letter-spacing:0.01em;
+  font-family:'Protest Revolution',cursive;
+  font-size:clamp(22px,2.6vw,34px);
+  letter-spacing:0.02em;
   transform:rotate(-1.8deg);
   /* irregular torn paper outline via clip-path */
   clip-path:polygon(
@@ -462,7 +462,7 @@ body.page-about .hero-video-wrap{
   position:relative;
   background:var(--orange-400);color:var(--ink);
   border:none;padding:22px 44px;
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:18px;letter-spacing:0.04em;text-transform:uppercase;
   cursor:pointer;display:inline-flex;align-items:center;gap:14px;
   font-style:italic;
@@ -533,7 +533,7 @@ body.page-about .hero-video-wrap{
 .marquee-track{
   display:flex;gap:36px;white-space:nowrap;
   animation:scroll 30s linear infinite;
-  font-family:'Archivo Black',sans-serif;font-size:22px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:22px;
   letter-spacing:0.02em;text-transform:uppercase;
   font-style:italic;
 }
@@ -601,7 +601,7 @@ body.page-about .hero-video-wrap{
 .section-tag.light{color:var(--orange-400);border-color:var(--orange-400)}
 
 .section-h{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(40px,7vw,96px);line-height:0.88;
   text-transform:uppercase;letter-spacing:-0.03em;
   color:var(--paper-cream);margin-bottom:56px;
@@ -653,7 +653,7 @@ body.page-about .hero-video-wrap{
 }
 .step:nth-child(2) .step-num{color:var(--ink)}
 .step-title{
-  font-family:'Archivo Black',sans-serif;font-size:26px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:26px;
   text-transform:uppercase;line-height:1;margin:8px 0 14px;
   font-style:italic;
 }
@@ -720,7 +720,7 @@ body.page-about .hero-video-wrap{
   margin-bottom:24px;
 }
 .manifesto-body .kicker{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(28px,3vw,40px);
   font-style:italic;
   color:var(--ink);
@@ -763,7 +763,7 @@ footer::before{
   position:relative;z-index:3;
 }
 footer h4{
-  font-family:'Archivo Black',sans-serif;font-size:14px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:14px;
   text-transform:uppercase;letter-spacing:0.1em;margin-bottom:14px;
   color:var(--orange-400);
   font-style:italic;
@@ -775,7 +775,7 @@ footer p,footer a{
 }
 footer a:hover{color:var(--orange-400);opacity:1}
 .footer-tag{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:48px;line-height:0.9;text-transform:uppercase;
   letter-spacing:-0.03em;margin-bottom:20px;
   font-style:italic;
@@ -783,7 +783,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 }
 .footer-tag em{font-style:italic;color:var(--orange-400)}
 .footer-vn{
-  font-family:'Permanent Marker',cursive;
+  font-family:'Protest Revolution',cursive;
   color:var(--accent-teal) !important;
   font-size:16px !important;
   margin-top:8px;
@@ -817,7 +817,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   border:2px solid var(--ink);
 }
 .modal-h{
-  font-family:'Archivo Black',sans-serif;font-size:36px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:36px;
   text-transform:uppercase;letter-spacing:-0.02em;margin-bottom:8px;
   font-style:italic;
 }
@@ -846,7 +846,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 .avatar-pick button.active{border-color:var(--ink);transform:scale(1.15)}
 .modal-submit{
   width:100%;background:var(--ink);color:var(--orange-400);
-  border:none;padding:16px;font-family:'Archivo Black',sans-serif;
+  border:none;padding:16px;font-family:'Archivo Black','Oswald',sans-serif;
   font-size:15px;letter-spacing:0.08em;text-transform:uppercase;
   cursor:pointer;transition:background 0.2s;
   font-style:italic;
@@ -855,7 +855,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 .modal-close{
   position:absolute;top:8px;right:12px;
   background:none;border:none;font-size:28px;cursor:pointer;
-  font-family:'Archivo Black',sans-serif;color:var(--ink);
+  font-family:'Archivo Black','Oswald',sans-serif;color:var(--ink);
   line-height:1;
 }
 .auth-tabs{
@@ -966,7 +966,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 }
 .crumb:hover{color:var(--orange-400)}
 .board-title{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(48px,8vw,128px);line-height:0.88;
   text-transform:uppercase;letter-spacing:-0.03em;
   color:var(--paper-cream);
@@ -974,7 +974,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 }
 .board-title em{color:var(--orange-400);font-style:italic}
 .board-vn{
-  font-family:'Permanent Marker',cursive;
+  font-family:'Protest Revolution',cursive;
   font-size:clamp(18px,2vw,24px);
   color:var(--accent-teal);
   margin-top:8px;
@@ -989,7 +989,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 .board-stats .stat{opacity:0.85}
 .board-stats .stat strong{
   color:var(--orange-400);
-  font-family:'Archivo Black',sans-serif;font-size:22px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:22px;
   display:block;font-style:italic;
 }
 
@@ -1001,7 +1001,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 .post-btn{
   background:var(--orange-400);color:var(--ink);border:none;
   padding:18px 32px;
-  font-family:'Archivo Black',sans-serif;font-size:15px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:15px;
   text-transform:uppercase;letter-spacing:0.04em;cursor:pointer;
   font-style:italic;
   clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);
@@ -1070,7 +1070,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   background:rgba(10,6,4,0.85);
   color:var(--orange-200);
   border:1.5px solid var(--orange-400);
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:18px;line-height:1;
   cursor:pointer;
   display:flex;align-items:center;justify-content:center;
@@ -1108,11 +1108,11 @@ footer a:hover{color:var(--orange-400);opacity:1}
   background:repeating-linear-gradient(45deg,var(--orange-400) 0 12px,var(--ink) 12px 24px);
   display:flex;align-items:center;justify-content:center;
   margin-bottom:12px;
-  font-family:'Archivo Black',sans-serif;font-size:14px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:14px;
   color:var(--paper-cream);text-transform:uppercase;letter-spacing:0.1em;
 }
 .post-card h3{
-  font-family:'Archivo Black',sans-serif;font-size:18px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:18px;
   text-transform:uppercase;line-height:1;margin-bottom:8px;
   color:var(--ink);
   font-style:italic;
@@ -1133,7 +1133,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   width:22px;height:22px;border-radius:50%;
   display:flex;align-items:center;justify-content:center;
   font-weight:900;font-size:10px;color:var(--ink);
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
 }
 .like-btn{
   background:none;border:none;cursor:pointer;
@@ -1157,7 +1157,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   color:var(--paper-cream);
 }
 .empty-wall h3{
-  font-family:'Archivo Black',sans-serif;font-size:32px;
+  font-family:'Archivo Black','Oswald',sans-serif;font-size:32px;
   text-transform:uppercase;margin-bottom:12px;color:var(--orange-400);
   font-style:italic;
 }
@@ -1206,7 +1206,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 .btn-ghost:hover{background:var(--ink);color:var(--orange-400)}
 .btn-submit{
   background:var(--ink);color:var(--orange-400);border:none;
-  padding:14px 28px;font-family:'Archivo Black',sans-serif;
+  padding:14px 28px;font-family:'Archivo Black','Oswald',sans-serif;
   font-size:14px;letter-spacing:0.08em;text-transform:uppercase;
   cursor:pointer;
   font-style:italic;
@@ -1271,7 +1271,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   position:relative;z-index:3;
 }
 .about-title{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(48px,8vw,128px);line-height:0.88;
   text-transform:uppercase;letter-spacing:-0.03em;
   color:var(--paper-cream);
@@ -1284,7 +1284,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   text-shadow:6px 6px 0 var(--ink),12px 12px 0 var(--accent-teal);
 }
 .about-vn{
-  font-family:'Permanent Marker',cursive;
+  font-family:'Protest Revolution',cursive;
   font-size:clamp(20px,2.4vw,28px);
   color:var(--accent-teal);
   margin-top:14px;
@@ -1396,7 +1396,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   filter:none;
 }
 .mockup-title{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:17px;
   font-style:italic;
   text-transform:uppercase;
@@ -1426,7 +1426,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   border-radius:50%;
   width:34px;height:34px;
   display:flex;align-items:center;justify-content:center;
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:24px;line-height:1;
   cursor:pointer;
   color:var(--ink);
@@ -1467,7 +1467,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
 .mockup-detail-body::-webkit-scrollbar-track{background:transparent}
 .mockup-detail-body::-webkit-scrollbar-thumb{background:var(--orange-400);border-radius:3px}
 .mockup-detail-title{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(26px,3vw,38px);
   text-transform:uppercase;
   letter-spacing:-0.02em;
@@ -1538,7 +1538,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   border-radius:50%;
   width:32px;height:32px;
   display:flex;align-items:center;justify-content:center;
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:24px;line-height:1;
   cursor:pointer;
   color:var(--ink);
@@ -1578,7 +1578,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   overflow:hidden;
 }
 .post-detail-title{
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-size:clamp(28px,3.4vw,40px);
   text-transform:uppercase;
   letter-spacing:-0.02em;
@@ -1600,7 +1600,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   width:36px;height:36px;
   border-radius:50%;
   display:flex;align-items:center;justify-content:center;
-  font-family:'Archivo Black',sans-serif;
+  font-family:'Archivo Black','Oswald',sans-serif;
   font-weight:900;font-size:15px;
   color:var(--ink);
 }
@@ -1713,7 +1713,7 @@ footer a:hover{color:var(--orange-400);opacity:1}
   .nav-links.open{display:flex}
   .nav-links li{list-style:none}
   .nav-links a{
-    font-family:'Archivo Black',sans-serif;
+    font-family:'Archivo Black','Oswald',sans-serif;
     font-size:26px;
     color:var(--paper-cream);
     text-transform:uppercase;
@@ -1825,30 +1825,41 @@ footer a:hover{color:var(--orange-400);opacity:1}
   .board-dots-5{width:120px;height:120px}
 
   /* about page */
-  .about-page{padding:100px 18px 60px}
-  .about-title{font-size:clamp(46px,12vw,72px)}
-  .about-title em{text-shadow:3px 3px 0 var(--ink),6px 6px 0 var(--accent-teal)}
+  .about-page{padding:96px 16px 60px;overflow-x:hidden}
+  .about-inner{max-width:100%}
+  .about-title{
+    font-size:clamp(40px,11vw,64px);
+    line-height:0.9;
+    word-break:break-word;
+    overflow-wrap:break-word;
+  }
+  .about-title em{text-shadow:2px 2px 0 var(--ink),4px 4px 0 var(--accent-teal)}
+  .about-vn{font-size:18px;margin-top:10px}
   .about-placeholder{padding:50px 24px;margin-top:40px}
-  .about-dots-1{width:160px;height:160px}
-  .about-dots-2{width:180px;height:180px}
+  .about-dots-1{width:140px;height:140px;left:-50px}
+  .about-dots-2{width:160px;height:160px;right:-50px}
 
-  /* mockup grid: 2 cols on tablet, 1 col on phone */
-  .mockup-grid{grid-template-columns:repeat(2,1fr);gap:24px 18px}
-  .mockup-intro{margin:28px 0 32px}
-  .mockup-intro p{font-size:15px}
-  .mockup-title{font-size:15px}
+  /* mockup grid: 1 col on phone — 2-col was too cramped, cards were overflowing on small screens */
+  .mockup-grid{grid-template-columns:1fr;gap:24px}
+  .mockup-intro{margin:24px 0 28px}
+  .mockup-intro p{font-size:14px;line-height:1.65}
+  .mockup-card{padding:12px 12px 14px;transform:rotate(0deg)}
+  .mockup-card:hover{transform:rotate(0deg) translateY(-4px) scale(1.01)}
+  .mockup-title{font-size:15px;padding-right:62px}
+  .mockup-num{top:6px;right:10px;font-size:10px;padding:2px 6px}
+  .mockup-img-wrap{aspect-ratio:16/10}
 
   /* mockup detail modal — near-fullscreen */
-  .modal-backdrop.mockup-detail-backdrop{padding:12px}
+  .modal-backdrop.mockup-detail-backdrop{padding:10px}
   .mockup-detail{
     width:100%;
     max-height:94vh;
     transform:rotate(0deg);
     box-shadow:5px 7px 0 var(--orange-400);
   }
-  .mockup-detail-img-wrap{max-height:45vh}
-  .mockup-detail-img{max-height:45vh}
-  .mockup-detail-img.img-missing{height:40vh}
+  .mockup-detail-img-wrap{max-height:42vh}
+  .mockup-detail-img{max-height:42vh}
+  .mockup-detail-img.img-missing{height:38vh}
   .mockup-detail-body{padding:18px 18px 22px}
   .mockup-detail-title{font-size:22px;padding-right:36px;margin:6px 0 14px}
   .mockup-detail-content p{font-size:14px;line-height:1.65}
@@ -1904,7 +1915,9 @@ footer a:hover{color:var(--orange-400);opacity:1}
   .hero-vn{font-size:13px;padding:7px 14px 9px}
   .marquee-track{font-size:16px}
   .nav-links a{font-size:22px}
-  .mockup-grid{grid-template-columns:1fr;gap:20px}
+  .about-title{font-size:clamp(36px,10vw,52px)}
+  .about-vn{font-size:16px}
+  .mockup-intro p{font-size:13px}
 }
 
 /* ============================================
